@@ -1,0 +1,7 @@
+!pip install -q ultralytics 
+!wget -O cars.mp4 "https://raw.githubusercontent.com/computervisioneng/real-time-number-plate-recognition-anpr/main/sample_30fps_1440.mp4"
+!pip install -q ultralytics
+!pip install -q ultralytics
+!wget -O cars.mp4 "https://raw.githubusercontent.com/computervisioneng/real-time-number-plate-recognition-anpr/main/sample_30fps_1440.mp4"
+!pip install -q ultralytics
+!wget -O cars.mp4 "https://raw.githubusercontent.com/computervisioneng/real-time-number-plate-recognition-anpr/main/sample_30fps_1440.mp4"
